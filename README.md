@@ -50,9 +50,9 @@ I'm interested in **product engineering, systems analysis and technical delivery
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-enzo-dark.svg?v=20b128975249">
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-enzo-light.svg?v=20b128975249">
-    <img src="./profile-3d-contrib/profile-enzo-dark.svg?v=20b128975249" alt="GitHub contributions visualized in 3D" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-enzo-dark.svg?v=9d101e5ab20a">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-enzo-light.svg?v=9d101e5ab20a">
+    <img src="./profile-3d-contrib/profile-enzo-dark.svg?v=9d101e5ab20a" alt="GitHub contributions visualized in 3D" width="100%" />
   </picture>
 </p>
 
